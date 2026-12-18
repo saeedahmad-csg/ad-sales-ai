@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env*
+!.env.example
+gen-lang-client-*.json
+.DS_Store
+Thumbs.db
